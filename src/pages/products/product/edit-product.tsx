@@ -6,9 +6,11 @@ import {
   Form,
   FormProps,
   Input,
+  InputNumber,
   Row,
   Select,
   Space,
+  Switch,
   Upload,
 } from 'antd'
 import type { UploadFile } from 'antd/lib'
@@ -95,6 +97,8 @@ export function EditProduct({
           url: image?.original_url,
         })),
         status: fullProductData.status,
+        show_in_carousel: fullProductData.show_in_carousel ?? false,
+        carousel_order: fullProductData.carousel_order ?? 0,
         title: fullProductData.title,
         decor: fullProductData.decor,
         design: fullProductData.design,
@@ -187,6 +191,35 @@ export function EditProduct({
           <Loading />
         </RenderIf>
         <RenderIf condition={!productLoading}>
+          <Row gutter={{ xs: 8, sm: 16 }}>
+            <Col
+              xs={24}
+              sm={12}
+            >
+              <Form.Item<IFormProduct>
+                name='show_in_carousel'
+                label='Ana səhifə karuselində göstər'
+                valuePropName='checked'
+              >
+                <Switch />
+              </Form.Item>
+            </Col>
+            <Col
+              xs={24}
+              sm={12}
+            >
+              <Form.Item<IFormProduct>
+                name='carousel_order'
+                label='Karuseldə sıra (kiçik rəqəm əvvəl)'
+              >
+                <InputNumber
+                  min={0}
+                  precision={0}
+                  className='w-full'
+                />
+              </Form.Item>
+            </Col>
+          </Row>
           <Row gutter={{ xs: 8, sm: 16 }}>
             <Col
               xs={24}

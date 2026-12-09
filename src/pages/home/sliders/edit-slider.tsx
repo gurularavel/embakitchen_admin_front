@@ -141,13 +141,6 @@ export function EditSlider({
             <Form.Item<IFieldForm>
               name={['title', 'az']}
               label='Başlıq(az)'
-              rules={[
-                {
-                  required: true,
-                  whitespace: true,
-                  message: 'Zəhmət olmasa başlıq əlavə edin(az)',
-                },
-              ]}
             >
               <Input placeholder='Başlıq(az)' />
             </Form.Item>
@@ -160,13 +153,6 @@ export function EditSlider({
             <Form.Item<IFieldForm>
               name={['title', 'en']}
               label='Başlıq(en)'
-              rules={[
-                {
-                  required: true,
-                  whitespace: true,
-                  message: 'Zəhmət olmasa başlıq əlavə edin(en)',
-                },
-              ]}
             >
               <Input placeholder='Başlıq(en)' />
             </Form.Item>
@@ -179,13 +165,6 @@ export function EditSlider({
             <Form.Item<IFieldForm>
               name={['title', 'ru']}
               label='Başlıq(ru)'
-              rules={[
-                {
-                  required: true,
-                  whitespace: true,
-                  message: 'Zəhmət olmasa başlıq əlavə edin(ru)',
-                },
-              ]}
             >
               <Input placeholder='Başlıq(ru)' />
             </Form.Item>
@@ -200,13 +179,6 @@ export function EditSlider({
             <Form.Item<IFieldForm>
               name={['excerpt', 'az']}
               label='Alt başlıq(az)'
-              rules={[
-                {
-                  required: true,
-                  whitespace: true,
-                  message: 'Zəhmət olmasa alt başlıq əlavə edin(az)',
-                },
-              ]}
             >
               <Input placeholder='Alt başlıq(az)' />
             </Form.Item>
@@ -219,13 +191,6 @@ export function EditSlider({
             <Form.Item<IFieldForm>
               name={['excerpt', 'en']}
               label='Alt başlıq(en)'
-              rules={[
-                {
-                  required: true,
-                  whitespace: true,
-                  message: 'Zəhmət olmasa alt başlıq əlavə edin(en)',
-                },
-              ]}
             >
               <Input placeholder='Alt başlıq(en)' />
             </Form.Item>
@@ -238,13 +203,6 @@ export function EditSlider({
             <Form.Item<IFieldForm>
               name={['excerpt', 'ru']}
               label='Alt başlıq(ru)'
-              rules={[
-                {
-                  required: true,
-                  whitespace: true,
-                  message: 'Zəhmət olmasa alt başlıq əlavə edin(ru)',
-                },
-              ]}
             >
               <Input placeholder='Alt başlıq(ru)' />
             </Form.Item>

@@ -5,6 +5,8 @@ export interface ICategory {
   title: ILangContent
   id: number
   status: boolean
+  show_in_carousel?: boolean
+  carousel_order?: number
   bannerImage: IFileProperties[]
 }
 
@@ -21,6 +23,8 @@ export interface IProduct {
   decor: ILangContent
   design: ILangContent
   status: boolean
+  show_in_carousel?: boolean
+  carousel_order?: number
   images: IFileProperties[]
   bannerImage: IFileProperties[]
   mainImage: IFileProperties[]
